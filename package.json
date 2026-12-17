@@ -99,7 +99,7 @@
     "playwright": "^1.58.2",
     "tailwindcss": "4.3.3",
     "typescript": "7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "wait-on": "^9.5.1",
     "wawoff2": "2.0.1"
   },
